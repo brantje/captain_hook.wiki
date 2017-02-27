@@ -5,9 +5,11 @@ Then supply the `server.key` and `server.crt` as follows:
 ```
 services:
   .... 
-  server_key: 'server.key'
-  servert_crt: 'server.crt'
-  token: 'bot_token'
+  telegram:
+    enabled: true  
+    server_key: 'server.key'
+    servert_crt: 'server.crt'
+    token: 'bot_token'
 ```
 
 Make sure you read [this](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Webhooks#requirements)
