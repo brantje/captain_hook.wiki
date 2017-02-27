@@ -9,4 +9,4 @@ services:
   servert_crt: 'server.crt'
 ```
 
-Make you read [this](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Webhooks#requirements)
+Make sure you read [this](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Webhooks#requirements)
