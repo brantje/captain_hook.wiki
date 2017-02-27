@@ -132,4 +132,4 @@ backend bot2
     server          bot2.example.com 127.0.0.1:5001 check inter 1000
 ```
 
-<sup>Based on [python-telegram-bot/wiki/Webhooks#requirements](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Webhooks#requirements)
+<sup>Based on [python-telegram-bot/wiki/Webhooks#requirements](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Webhooks#requirements)</sup>
