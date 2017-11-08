@@ -1,1 +1,1 @@
-tbd
+Let's say, for example, you want to process hooks from a service called `Foobar`.
