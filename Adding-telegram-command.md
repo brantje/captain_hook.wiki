@@ -22,7 +22,7 @@ class FoobarCommand(BaseCommand):
 
 ```
 Each command file needs to have 2 functions: **run** and **get_description**.   
-`run()`, will be ran when the command is called, `get_description()` is called when `/start` is called.   
+`run()` will be ran when the command is called and `get_description()` is called when the command `/start` is ran.   
  
 In the command class you have access to the following variables / functions
 -  `messageObj` - Telegram message object, see below
