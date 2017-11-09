@@ -21,7 +21,7 @@ class FoobarCommand(BaseCommand):
 						  text='Foobar')
 
 ```
-Each command file needs to have 2 functions: *run* and *get_description*.   
+Each command file needs to have 2 functions: **run** and **get_description**.   
 `run`, will be ran when the command is called, `get_description` is called when `/start` is called.   
  
 In the command class you have access to the following variables / functions
