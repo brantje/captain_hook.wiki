@@ -27,7 +27,7 @@ Each command file needs to have 2 functions: **run** and **get_description**.
 In the command class you have access to the following variables / functions
 -  `messageObj` - Telegram message object, see below
 - `self.send_message()`, `self.send_document()`, `self.send_photo()`  are aliases to the functions in `self.telegram_bot`
-- `self.telegram_bot`- is an instance of (python-telegram-bot)[https://github.com/python-telegram-bot/python-telegram-bot].   
+- `self.telegram_bot`- is an instance of [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot).   
    
    
 messageObj is a telegram message object, which looks like the following:   
