@@ -1,6 +1,6 @@
 Let's say, for example, you want to add a command called `Foobar`.   
    
-Inside the `services/telegram` folder, there is a folder called `commands` (create if not exist).    
+Inside the `services/telegram` folder, there is a folder called `commands`.    
 Create a new folder here, called `foobar`.    
 Inside it create a script with the name of the command.    
 So you create `foobar.py` with these contents:   
