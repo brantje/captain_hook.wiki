@@ -33,8 +33,6 @@ In the command class you have access to the following variables / functions
 messageObj is a telegram message object, which looks like the following:   
 ```json
 {
-   "update_id":10000,
-   "message":{
       "date":1441645532,
       "chat":{
          "last_name":"Test Lastname",
@@ -50,6 +48,7 @@ messageObj is a telegram message object, which looks like the following:
          "first_name":"Test Firstname",
          "username":"Testusername"
       },
-      "text":"/start"
-   }
+      "text":"/testing 1 2 3",
+      "command": "testing",
+      "args": ['1', '2', '3']
 ```
