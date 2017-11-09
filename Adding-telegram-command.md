@@ -50,5 +50,5 @@ messageObj is a telegram message object, which looks like the following:
       },
       "text":"/testing 1 2 3",
       "command": "testing",
-      "args": ['1', '2', '3']
+      "args": ["1", "2", "3"]
 ```
